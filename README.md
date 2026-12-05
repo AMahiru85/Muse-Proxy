@@ -17,7 +17,7 @@
    [AGENTS.md](https://github.com/AMahiru85/Muse-Proxy/blob/main/AGENTS.md)
    [system_prompt.md](https://github.com/AMahiru85/Muse-Proxy/blob/main/system_prompt.md)
 
-4. 发送对话：
+3. 发送对话：
 
    ```text
    重启一下你的云电脑看看要多久
@@ -25,9 +25,8 @@
 
    等它重启后，开一个新旁聊。
 
-5. 发送下方全文给它，并按照指引给予 **总是允许权限** 和进行操作，即可搭建家宽代理节点。
-
-6.错误解决方法，将代理软件中的日志或报错发送给Muse，或直接描述失败的状况
+4. 发送下方全文给它，并按照指引给予 **总是允许权限** 和进行操作，即可搭建家宽代理节点。
+   5. 错误解决方法，将代理软件中的日志或报错发送给Muse，或直接描述失败的状况  
 
 ---
 
